@@ -1,0 +1,43 @@
+{
+  "niche": "Pest Control Services",
+  "tone": "Professional, reliable, protective",
+  "tagline": "Trusted pest protection for your Vadodara home",
+  "primary_hex": "#1e3a8a",
+  "secondary_hex": "#0f766e",
+  "accent_hex": "#ea580c",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#0f172a",
+  "heading_font": "Outfit",
+  "body_font": "Inter",
+  "border_radius": "rounded-xl",
+  "shadow_style": "shadow-md shadow-slate-200",
+  "brand_initials": "PC",
+  "services": [
+    {
+      "name": "General Pest Control",
+      "short": "Comprehensive treatment for common household pests including ants, spiders, and silverfish.",
+      "benefit": "Maintain a clean and sanitary living environment."
+    },
+    {
+      "name": "Termite Management",
+      "short": "Specialized inspection and preventative treatments to protect your property structure.",
+      "benefit": "Protect your home from costly structural damage."
+    },
+    {
+      "name": "Rodent Exclusion",
+      "short": "Identification of entry points and safe removal of rats and mice.",
+      "benefit": "Prevent property damage and health hazards."
+    },
+    {
+      "name": "Cockroach Eradication",
+      "short": "Targeted gel and baiting systems to eliminate infestations at the source.",
+      "benefit": "Ensure a hygienic kitchen and pantry space."
+    },
+    {
+      "name": "Mosquito Control",
+      "short": "Seasonal spraying and larvae management for outdoor living areas.",
+      "benefit": "Reduce the risk of mosquito-borne illnesses."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
